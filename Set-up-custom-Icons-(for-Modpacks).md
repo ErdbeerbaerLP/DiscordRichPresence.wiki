@@ -20,6 +20,8 @@ Scroll down and click "Add Image(s)"
 - [world - Shown while playing singleplayer](https://cdn.discordapp.com/app-assets/511106082366554122/511114078580899841.png)
 - [49tz49873897485 - Shown when playing on hypixel](https://cdn.discordapp.com/app-assets/511106082366554122/511114215830978570.png)
 
+If you want to leave one as it was before, just upload the same image (the links above are direct links to the images)
+
 You can set an custom icon for an modpack server too. Just install this mod on the server and set an icon key there, then upload an image with that key to the assets
 
 ## Changing client id in config (client only)
