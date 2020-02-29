@@ -3,9 +3,11 @@
 Open https://discordapp.com/developers/applications and click on "New Application"
 
 Enter the name of the modpack or just "Minecraft". This will be the game title shown to other discord users
+
 ![](http://api.erdbeerbaer.tk/imgs/FA13.PNG)
 
 Now click on Rich Presence on the left side and you are ready to add the icons
+
 ![](http://api.erdbeerbaer.tk/imgs/7643.PNG)
 
 Scroll down and click "Add Image(s)"
