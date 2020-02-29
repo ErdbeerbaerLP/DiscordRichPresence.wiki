@@ -24,3 +24,7 @@ You can set an custom icon for an modpack server too. Just install this mod on t
 
 ## Changing client id in config (client only)
 Now open your modpacks DiscordRPC onfig file and change the client id in the config.
+
+You can find it on the General Information tab
+
+![](http://api.erdbeerbaer.tk/imgs/234986565.PNG)
